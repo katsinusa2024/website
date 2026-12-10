@@ -16,6 +16,11 @@ import nov5 from '../../assets/images/events/vatche-nov5.png';
 import nov19 from '../../assets/images/events/greeknight-nov19.png';
 import nov12 from '../../assets/images/events/mediterenian-nov12.PNG';
 import dec31 from '../../assets/images/events/marjana-dec31.PNG';
+import dec10 from '../../assets/images/events/greek-dec10.png'
+import jan19 from '../../assets/images/events/jack-jan19.png'
+import dec17 from '../../assets/images/events/mediterenian-dec17.png'
+import jan10 from '../../assets/images/events/tyom-jan10.png'
+import jan7 from '../../assets/images/events/vatche-jan7.png'
 
 const now = new Date();
 
@@ -155,6 +160,46 @@ const eventsMock = [
     date: {day: '12', month: 'Nov', year: '2026'}, // not needed for template
     imgUrl: nov12,
     isRecurring: false,
+  },
+  {
+    id: uuid(),
+    title: 'GREEK NIGHT',
+    description: 'Live Greek Music, Fine Dining, AUTHENTIC EXPERIENCE',
+    date: { day: '10', month: 'Dec', year: '2026' },
+    imgUrl: dec10,
+    isRecurring: false,
+  },
+  {
+    id: uuid(),
+    title: 'Vatche & His Band',
+    description: 'The Legendary Maestro of Mediterranean Music',
+    date: { day: '7', month: 'Jan', year: '2027' },
+    imgUrl: jan7,
+    isRecurring: false,
+  },
+  {
+    id: uuid(),
+    title: 'MEDITERRANEAN',
+    description: 'AFFAIR PARTY',
+    date: {day: '17', month: 'Dec', year: '2026'}, // not needed for template
+    imgUrl: dec17,
+    isRecurring: false,
+  },
+  {
+    id: uuid(),
+    title: 'Jack Jr',
+    description: 'Jack Assadourian is a comedian of Armenian and Mexican descent who has gained popularity for his unique perspective and hilarious observations on life.',
+    date: { day: '19', month: 'Jan', year: '2027' },
+    imgUrl: jan19,
+    isRecurring: false,
+  },
+  {
+    id: uuid(),
+    title: 'Tyom',
+    description: 'Birthday Solo Concert',
+    date: { day: '10', month: 'Jan', year: '2027' }, // not needed for template
+    imgUrl: jan10,
+    isRecurring: true,
   },
 ];
 
